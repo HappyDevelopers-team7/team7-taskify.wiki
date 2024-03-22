@@ -1,0 +1,57 @@
+### 💁🏼‍♀️ 7팀 소개
+<ul>
+ <li>
+      <a href="">팀원별 R&R을 소개합니다</a>
+ </li>
+</ul>
+
+### ☘️ 프로젝트 개요
+
+<ul>
+ <li>
+      <a href="">프로젝트 개요</a>
+ </li>
+</ul>
+
+### ✨ 주요 기능
+<ul>
+ <li>
+      <a href="">라우터 로그인 권한에 따른 분기 처리</a>
+ </li>
+ <li>
+      <a href="">웹접근성</a>
+ </li>
+</ul>
+
+### 🤓 이슈 관리
+
+<ul>
+ <li>
+    <a href='https://github.com/HappyDevelopers-team7/team7-taskify/issues?q=is%3Aissue+is%3Aclosed'>바로가기</a>
+ </li>
+</ul>
+
+### ❗️ 트러블 슈팅
+
+<ul>
+ <li>
+    <a href='https://github.com/HappyDevelopers-team7/team7-taskify/discussions/categories/%EC%98%A4%EB%A5%98-%ED%95%B4%EA%B2%B0-%EA%B8%B0%EB%A1%9D'>바로가기</a>
+ </li>
+</ul>
+
+
+### 📝 팀회의 기록
+
+<ul>
+ <li>
+      <a href="https://github.com/HappyDevelopers-team7/team7-taskify/discussions/categories/%ED%9A%8C%EC%9D%98%EB%A1%9D">바로가기</a>
+ </li>
+</ul>
+
+### 🎀 팀회고 기록
+
+<ul>
+ <li>
+      <a href="https://github.com/HappyDevelopers-team7/team7-taskify/discussions/categories/%ED%9A%8C%EA%B3%A0%EB%A1%9D">바로가기</a>
+ </li>
+</ul>
