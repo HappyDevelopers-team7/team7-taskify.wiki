@@ -1,7 +1,7 @@
 ### 💁🏼‍♀️ 7팀 소개
 <ul>
  <li>
-      <a href="">팀원별 R&R을 소개합니다</a>
+      <a href="https://github.com/HappyDevelopers-team7/team7-taskify/wiki/R&R">팀원별 R&R을 소개합니다</a>
  </li>
 </ul>
 
