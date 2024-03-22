@@ -13,6 +13,14 @@
  </li>
 </ul>
 
+### 🎨 UX 고민
+
+<ul>
+ <li>
+      <a href="https://github.com/HappyDevelopers-team7/team7-taskify/wiki/UX-%EA%B3%A0%EB%AF%BC">UX 고민</a>
+ </li>
+</ul>
+
 ### ✨ 주요 기능
 <ul>
  <li>
