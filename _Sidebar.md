@@ -31,19 +31,19 @@
  </li>
 </ul>
 
-### 🤓 이슈 관리
-
-<ul>
- <li>
-    <a href='https://github.com/HappyDevelopers-team7/team7-taskify/issues?q=is%3Aissue+is%3Aclosed'>바로가기</a>
- </li>
-</ul>
-
 ### ❗️ 트러블 슈팅
 
 <ul>
  <li>
     <a href='https://github.com/HappyDevelopers-team7/team7-taskify/discussions/categories/%EC%98%A4%EB%A5%98-%ED%95%B4%EA%B2%B0-%EA%B8%B0%EB%A1%9D'>바로가기</a>
+ </li>
+</ul>
+
+### 🤓 이슈 관리
+
+<ul>
+ <li>
+    <a href='https://github.com/HappyDevelopers-team7/team7-taskify/issues?q=is%3Aissue+is%3Aclosed'>바로가기</a>
  </li>
 </ul>
 
