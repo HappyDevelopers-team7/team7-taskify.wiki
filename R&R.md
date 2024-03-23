@@ -97,3 +97,8 @@
 
 
 #### 공통 
+
+
+## 🎀 피그잼으로 R&R 정리
+
+![image](https://github.com/HappyDevelopers-team7/team7-taskify/assets/134386378/a0d7da4f-941f-4f2b-a971-cceb1afdafd3)
