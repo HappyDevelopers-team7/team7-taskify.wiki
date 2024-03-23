@@ -23,11 +23,16 @@
 
 <br>
 
-### 📌 칼럼 더보기로 교체하고 애니메이션으로 더 멋지게!
+## 📌 칼럼 더보기로 교체 및 애니메이션 추가
 
 ![ezgif com-video-to-gif-converter](https://github.com/HappyDevelopers-team7/team7-taskify/assets/134386378/720d764e-8379-4f42-bc35-9774e0e33c20)
 
 - 모바일 화면 디자인을 고려해서 칼럼 마다 무한 스크롤을 적용하는 기획에서 더보기 버튼으로 교체하였습니다.
 - 준용님의 멋진 애니메이션 추가로 시선 집중!! 👀
+
+## 📌 대시보드 색상 선택 컬러 피커로 할 수 있도록
+
+![image](https://github.com/HappyDevelopers-team7/team7-taskify/assets/134386378/30d0042f-7b08-4244-8317-3f28a266cbec)
+
 
 
