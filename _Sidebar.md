@@ -32,6 +32,9 @@
  <li>
       <a href="https://github.com/HappyDevelopers-team7/team7-taskify/wiki/%EC%9B%B9-%EC%A0%91%EA%B7%BC%EC%84%B1-%3F-%EB%82%AF%EC%84%A4%EC%96%B4%EB%8F%84-%EC%9D%B4%EA%B2%A8%EB%82%B4!">웹접근성</a>
  </li>
+ <li>
+      <a href="https://github.com/HappyDevelopers-team7/team7-taskify/wiki/Q&A">바로가기</a>
+ </li>
 </ul>
 
 ### ❗️ 트러블 슈팅
