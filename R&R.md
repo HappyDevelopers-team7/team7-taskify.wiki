@@ -99,6 +99,7 @@
 #### 공통 
 
 
-## 🎀 피그잼으로 R&R 정리
+## 🎀 피그잼으로 R&R 정리 ([피그잼 바로가기](https://www.figma.com/file/t5D8oYbPtXMnFJrXEdQ6F0/7%ED%8C%80-%ED%94%BC%EA%B7%B8%EC%9E%BC?type=whiteboard&node-id=1%3A17&t=3Q5QBrmT7RG56V5x-1))
 
-![image](https://github.com/HappyDevelopers-team7/team7-taskify/assets/134386378/a0d7da4f-941f-4f2b-a971-cceb1afdafd3)
+![image](https://github.com/HappyDevelopers-team7/team7-taskify/assets/134386378/662b1f56-4b7b-4342-8394-0aeea7ef815d)
+
